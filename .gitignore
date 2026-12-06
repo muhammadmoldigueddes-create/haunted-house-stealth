@@ -1,0 +1,21 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.pidb
+*.pdb
+.vs/
+# Assets are not shared (Unity Technologies); only scripts are tracked
+/Assets/*
+!/Assets/Scripts/
+!/Assets/Scripts/**
+# Builds go in GitHub Releases, not in the repo
+*.exe
+*.zip
+*_BurstDebugInformation_DoNotShip/
